@@ -12,11 +12,13 @@ Krótki i jasny opis proponowanej funkcji
 ## Problem do rozwiązania
 Opisz problem, który ta funkcja ma rozwiązać
 
-## Proponowane rozwiązanie
-Opisz jak funkcja powinna działać
+## Proponowane zachowanie
+Opisz jak powinna działać nowa funkcjopnalność
 
-## Alternatywy
-Opisz inne rozwiązania, które rozważałeś
+## Priorytet
+- [ ] Niski
+- [ ] Średni
+- [ ] Wysoki
 
 ## Załączniki
 Dodaj makiety, szkice lub inne materiały pomocnicze
